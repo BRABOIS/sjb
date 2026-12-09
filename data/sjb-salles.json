@@ -1,0 +1,152 @@
+[
+  {
+    "source": "Ste Jeanne-d’Arc",
+    "nom": "SJA ensemble",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "Ste-Geneviève",
+    "nom": "Ste-Geneviève",
+    "couleur": "#52a879"
+  },
+  {
+    "source": "St-Denis (salle du haut) 1",
+    "nom": "St-Denis haut 1",
+    "couleur": "#a9d2f3"
+  },
+  {
+    "source": "St-Denis (salle du haut) 2",
+    "nom": "St-Denis haut 2",
+    "couleur": "#849de0"
+  },
+  {
+    "source": "Bse-Isabelle",
+    "nom": "Bse-Isabelle",
+    "couleur": "#c9afe8"
+  },
+  {
+    "source": "Chapelle de l’Annonciation",
+    "nom": "Chapelle",
+    "couleur": "#e5e7eb"
+  },
+  {
+    "source": "Mariage de la Vierge",
+    "nom": "Mariage de la Vierge",
+    "couleur": "#a78bca"
+  },
+  {
+    "source": "Église",
+    "nom": "Église",
+    "couleur": "#ffffff"
+  },
+  {
+    "source": "St-Denis (salle du bas)",
+    "nom": "St-Denis bas",
+    "couleur": "#6da9df"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 1 (côté Ste-Geneviève)",
+    "nom": "SJA 1",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 (côté cuisine)",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "",
+    "nom": "Salle non précisée",
+    "couleur": "#e2d4f5"
+  },
+  {
+    "source": "St-Martin / Salle St-Carlo-Acutis",
+    "nom": "St-Carlo-Acutis / St-Martin",
+    "couleur": "#e2d4f5"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 1 Côté Cuisine",
+    "nom": "SJA 1",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 Côté Ste-Geneviève",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "St-Martin / St-Carlo-Acutis",
+    "nom": "St-Carlo-Acutis / St-Martin",
+    "couleur": "#e2d4f5"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 1 Côté Ste-Geneviève",
+    "nom": "SJA 1",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 Côté Cuisine",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 1 Côte Ste-Genevieve",
+    "nom": "SJA 1",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 Côte Cuisine",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 1 Côté Ste-Genevieve",
+    "nom": "SJA 1",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "St Carlo Acutis",
+    "nom": "St-Carlo-Acutis / St-Martin",
+    "couleur": "#e2d4f5"
+  },
+  {
+    "source": "St-Carlo-Acutis",
+    "nom": "St-Carlo-Acutis / St-Martin",
+    "couleur": "#e2d4f5"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 1 Coté Ste-Genevieve",
+    "nom": "SJA 1",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 Coté Cusiine",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 1 Cote Ste-Genevieve",
+    "nom": "SJA 1",
+    "couleur": "#86c995"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 Cote Cuisine",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 Coté Cuisine",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "Ste Jeanne-d’Arc 2 Cote Ste-Cuisine",
+    "nom": "SJA 2",
+    "couleur": "#b5e3ad"
+  },
+  {
+    "source": "St- Carlo-Acutis",
+    "nom": "St-Carlo-Acutis / St-Martin",
+    "couleur": "#e2d4f5"
+  }
+]
