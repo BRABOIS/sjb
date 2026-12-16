@@ -11,8 +11,8 @@ header('Content-Type: application/json; charset=utf-8');
 $stage='config';
 try {
  $c=require '/home/sjbneuilxg/salles-prive/config.php';
- foreach(['smtp_host','smtp_port','smtp_user','smtp_password','smtp_from','smtp_test_to'] as $k) if(empty($c[$k])) throw new RuntimeException();
- foreach(['smtp_from','smtp_test_to'] as $k) if(!filter_var($c[$k],FILTER_VALIDATE_EMAIL)||preg_match('/[\r\n]/',$c[$k])) throw new RuntimeException();
+ foreach(['smtp_host','smtp_port','smtp_user','smtp_password','smtp_from','smtp_test_to'] as $k) if(empty($c[$k])) {echo json_encode(['ok'=>false,'stage'=>'config','missing'=>$k]);exit;}
+ foreach(['smtp_from','smtp_test_to'] as $k) if(!filter_var($c[$k],FILTER_VALIDATE_EMAIL)||preg_match('/[\r\n]/',$c[$k])) {echo json_encode(['ok'=>false,'stage'=>'config','invalid'=>$k]);exit;}
  $stage='lock';
  $lock=@fopen('/home/sjbneuilxg/salles-prive/logs/smtp-test.lock','x');
  if(!$lock){echo json_encode(['ok'=>false,'stage'=>'already_attempted']);exit;}
