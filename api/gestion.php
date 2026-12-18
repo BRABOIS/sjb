@@ -1,6 +1,6 @@
 <?php
 try{require __DIR__.'/auth-lib.php';
-if(($_GET['view']??'')==='history'){need(2);out(q('SELECT h.created_at,h.action,h.details,d.reference,u.email FROM historique h JOIN demandes d ON d.id=h.demande_id LEFT JOIN utilisateurs u ON u.id=h.utilisateur_id ORDER BY h.id DESC LIMIT 200')->fetchAll(PDO::FETCH_ASSOC));}
+if(($_GET['view']??'')==='history'){need(2);$rows=q('SELECT h.created_at,h.action,h.details,d.id AS demande_id,d.reference,d.statut,p.email AS demandeur_email,u.email AS auteur_email,s.nom AS salle_souhaitee FROM historique h JOIN demandes d ON d.id=h.demande_id JOIN demandeurs p ON p.id=d.demandeur_id LEFT JOIN salles s ON s.id=d.salle_souhaitee_id LEFT JOIN utilisateurs u ON u.id=h.utilisateur_id ORDER BY h.id DESC LIMIT 200')->fetchAll(PDO::FETCH_ASSOC);$slots=[];foreach($rows as &$row){$id=$row['demande_id'];if(!isset($slots[$id]))$slots[$id]=q('SELECT c.debut,c.fin,c.statut,s.nom AS salle_attribuee FROM creneaux c LEFT JOIN salles s ON s.id=c.salle_attribuee_id WHERE c.demande_id=? ORDER BY c.debut',[$id])->fetchAll(PDO::FETCH_ASSOC);$row['creneaux']=$slots[$id];}unset($row);out($rows);}
 $me=need(3);
 if($_SERVER['REQUEST_METHOD']==='GET')out(['users'=>q('SELECT u.id,u.email,u.role,u.actif,(SELECT GROUP_CONCAT(groupe_code) FROM utilisateurs_groupes WHERE utilisateur_id=u.id) AS groupes FROM utilisateurs u ORDER BY email')->fetchAll(PDO::FETCH_ASSOC),'groups'=>q('SELECT code FROM groupes ORDER BY code')->fetchAll(PDO::FETCH_COLUMN),'level'=>$me['level']]);
 same_origin();if($_SERVER['REQUEST_METHOD']!=='POST')out([],405);
